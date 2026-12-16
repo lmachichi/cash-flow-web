@@ -10,8 +10,8 @@
 const API_BASE_URL =
     window.location.hostname === "localhost" ||
     window.location.hostname === "127.0.0.1"
-        ? "https://saas-ekc6.onrender.com/api"
-        : "https://fintech-api-l2bh.onrender.com/api";
+        ? "http://192.168.15.5:8080/api"
+        : "https://cash-flow-api-c0tr.onrender.com/api";
 
 
 
